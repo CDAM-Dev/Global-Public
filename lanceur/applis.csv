@@ -1,0 +1,5 @@
+id;libelle;depot;branche;lanceur
+scraper;Scraper LSEG CDAM (lakehouse, batchs);CDAM-Dev/Scraper;main;lancer_scraper.bat
+planificateur;Scraper : planificateur des batchs seul;CDAM-Dev/Scraper;main;lancer_planificateur.bat
+pms;PMS;CDAM-Dev/PMS;main;outils/PMS_depuis_GitHub.bat
+labo;Labo fonds a echeance;CDAM-Dev/Labo-Fonds-Echeance;main;lancer_app.bat
