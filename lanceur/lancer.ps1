@@ -86,7 +86,8 @@ function Lancer($appli, $jeton, $reste) {
 
 $applis = Import-Csv -Path (Join-Path $ici 'applis.csv') -Delimiter ';'
 $forcer = $Args_ -contains '--jeton'
-$autres = @($Args_ | Where-Object { $_ -ne '--jeton' })
+# sans argument, PowerShell 5.1 fait passer un $null dans le pipeline : on l'ecarte
+$autres = @($Args_ | Where-Object { $_ -and $_ -ne '--jeton' })
 $jeton = Lire-Jeton -Forcer:$forcer
 
 if ($autres.Count -gt 0) {
