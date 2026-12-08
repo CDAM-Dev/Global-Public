@@ -3,4 +3,4 @@ scraper;Scraper LSEG CDAM (lakehouse, batchs);CDAM-Dev/Scraper;main;lancer_scrap
 planificateur;Scraper : planificateur des batchs seul;CDAM-Dev/Scraper;main;lancer_planificateur.bat
 pms;PMS;CDAM-Dev/PMS;main;outils/PMS_depuis_GitHub.bat
 labo;Labo fonds a echeance;CDAM-Dev/Labo-Fonds-Echeance;main;lancer_app.bat
-creditrisk;CreditRisk (fiche emetteur PIT, signal credit);CDAM-Dev/CreditRisk;plan-action;outils/CreditRisk_depuis_GitHub.bat
+creditrisk;CreditRisk (fiche emetteur PIT, signal credit);CDAM-Dev/CreditRisk;plan-action;lancer_app.bat
