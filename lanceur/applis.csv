@@ -4,3 +4,4 @@ planificateur;Scraper : planificateur des batchs seul;CDAM-Dev/Scraper;main;lanc
 pms;PMS;CDAM-Dev/PMS;main;outils/PMS_depuis_GitHub.bat
 labo;Labo fonds a echeance;CDAM-Dev/Labo-Fonds-Echeance;main;lancer_app.bat
 creditrisk;CreditRisk (fiche emetteur PIT, signal credit);CDAM-Dev/CreditRisk;plan-action;lancer_app.bat
+robot_dss;PMS : robot DSS (fichiers Datascope du jour, tache quotidienne);CDAM-Dev/PMS;main;outils/Robot_DSS_depuis_GitHub.bat

@@ -20,7 +20,10 @@ poste seulement.
    environnement Python (uv) ; ensuite elle se met à jour toute seule.
 
 Lancer directement une appli, sans menu : `CDAM.bat scraper` (identifiants dans
-`lanceur/applis.csv`). Changer de jeton : `CDAM.bat --jeton`, ou `J` dans le menu.
+`lanceur/applis.csv`).
+
+Robot DSS (`CDAM.bat robot_dss`) : rapatrie les fichiers Datascope du jour dans un dossier
+demandé au premier lancement (le PMS y lit), puis propose une tâche Windows quotidienne. Changer de jeton : `CDAM.bat --jeton`, ou `J` dans le menu.
 
 ## Créer le jeton GitHub (lecture seule)
 
